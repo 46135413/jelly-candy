@@ -1,64 +1,3 @@
-{"ev": "intel_drawer_empty", "t": 1795525139, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 14, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525151, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 14, "ev": "modal_back_fallback", "t": 1795525154, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525164, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 15, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525176, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 15, "ev": "modal_back_fallback", "t": 1795525179, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525189, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 16, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525200, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 16, "ev": "modal_back_fallback", "t": 1795525204, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525216, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 17, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525233, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 17, "ev": "modal_back_fallback", "t": 1795525237, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525249, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 18, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525264, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 18, "ev": "modal_back_fallback", "t": 1795525268, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525280, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 19, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525296, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 19, "ev": "modal_back_fallback", "t": 1795525300, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525313, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 20, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525329, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 20, "ev": "modal_back_fallback", "t": 1795525332, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525345, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 21, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525360, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 21, "ev": "modal_back_fallback", "t": 1795525363, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525375, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 22, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525391, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 22, "ev": "modal_back_fallback", "t": 1795525394, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525407, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 23, "score": 0.631, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525422, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 23, "ev": "modal_back_fallback", "t": 1795525425, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525439, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 24, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525456, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 24, "ev": "modal_back_fallback", "t": 1795525459, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525473, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 25, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525485, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 25, "ev": "modal_back_fallback", "t": 1795525488, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525501, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 26, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525518, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 26, "ev": "modal_back_fallback", "t": 1795525521, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525534, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 27, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525546, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 27, "ev": "modal_back_fallback", "t": 1795525549, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525561, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 28, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525577, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 28, "ev": "modal_back_fallback", "t": 1795525580, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525589, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 29, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525605, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 29, "ev": "modal_back_fallback", "t": 1795525609, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525622, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 30, "score": 0.631, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525638, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 30, "ev": "modal_back_fallback", "t": 1795525641, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525655, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 31, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525671, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 31, "ev": "modal_back_fallback", "t": 1795525674, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525687, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 32, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525699, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 32, "ev": "modal_back_fallback", "t": 1795525702, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525715, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 33, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525732, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 33, "ev": "modal_back_fallback", "t": 1795525735, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795525748, "who": "[AAA]笑傲小小号单防"}
 {"cycle": 34, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795525764, "who": "[AAA]笑傲小小号单防"}
 {"cycle": 34, "ev": "modal_back_fallback", "t": 1795525767, "who": "[AAA]笑傲小小号单防"}
 {"ev": "intel_drawer_empty", "t": 1795525777, "who": "[AAA]笑傲小小号单防"}
@@ -8998,3 +8937,64 @@
 {"cycle": 154, "ev": "modal_back_fallback", "t": 1795923099, "who": "[AAA]笑傲小小号单防"}
 {"ev": "intel_drawer_empty", "t": 1795923111, "who": "[AAA]笑傲小小号单防"}
 {"cycle": 155, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923125, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 155, "ev": "modal_back_fallback", "t": 1795923133, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923144, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 156, "score": 0.615, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923159, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 156, "ev": "modal_back_fallback", "t": 1795923163, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923173, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 157, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923186, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 157, "ev": "modal_back_fallback", "t": 1795923193, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 157, "ev": "modal_back_fallback", "t": 1795923197, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 157, "tries": 4, "ev": "not_board", "t": 1795923197, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 158, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923237, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 158, "ev": "modal_back_fallback", "t": 1795923243, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 158, "ev": "modal_back_fallback", "t": 1795923247, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 158, "tries": 4, "ev": "not_board", "t": 1795923248, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 159, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923289, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 159, "ev": "modal_back_fallback", "t": 1795923295, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 159, "ev": "modal_back_fallback", "t": 1795923298, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 159, "tries": 4, "ev": "not_board", "t": 1795923299, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 160, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923330, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 160, "ev": "modal_back_fallback", "t": 1795923336, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 160, "ev": "modal_back_fallback", "t": 1795923340, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 160, "tries": 4, "ev": "not_board", "t": 1795923341, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 161, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923375, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 161, "ev": "modal_back_fallback", "t": 1795923382, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923392, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 162, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923404, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 162, "ev": "modal_back_fallback", "t": 1795923411, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923421, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 163, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923433, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 163, "ev": "modal_back_fallback", "t": 1795923437, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923446, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 164, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923458, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 164, "ev": "modal_back_fallback", "t": 1795923464, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 164, "ev": "modal_back_fallback", "t": 1795923468, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 164, "tries": 4, "ev": "not_board", "t": 1795923468, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 165, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923501, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 165, "ev": "modal_back_fallback", "t": 1795923504, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923513, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 166, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923526, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 166, "ev": "modal_back_fallback", "t": 1795923529, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923538, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 167, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923550, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 167, "ev": "modal_back_fallback", "t": 1795923557, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923566, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 168, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923579, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 168, "ev": "modal_back_fallback", "t": 1795923582, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923591, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 169, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923603, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 169, "ev": "modal_back_fallback", "t": 1795923609, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 169, "ev": "modal_back_fallback", "t": 1795923612, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 169, "tries": 4, "ev": "not_board", "t": 1795923613, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 170, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923643, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 170, "ev": "modal_back_fallback", "t": 1795923646, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923656, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 171, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923668, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 171, "ev": "modal_back_fallback", "t": 1795923671, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923680, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 172, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923693, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 172, "ev": "modal_back_fallback", "t": 1795923696, "who": "[AAA]笑傲小小号单防"}
+{"ev": "intel_drawer_empty", "t": 1795923705, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 173, "score": 0.617, "at": [670, 132], "ev": "modal_close_lowconf", "t": 1795923717, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 173, "ev": "modal_back_fallback", "t": 1795923724, "who": "[AAA]笑傲小小号单防"}
