@@ -1,51 +1,3 @@
-{"cycle": 57, "ev": "modal_back_fallback", "t": 1795529828, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 1, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795529881, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 1, "ev": "modal_back_fallback", "t": 1795529884, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795529897, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 2, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795529913, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 2, "ev": "modal_back_fallback", "t": 1795529917, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795529930, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 3, "score": 0.629, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795529946, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 3, "ev": "modal_back_fallback", "t": 1795529950, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795529963, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 4, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795529976, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 4, "ev": "modal_back_fallback", "t": 1795529979, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795529991, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 5, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530004, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 5, "ev": "modal_back_fallback", "t": 1795530007, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530019, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 6, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530032, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 6, "ev": "modal_back_fallback", "t": 1795530035, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530045, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 7, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530061, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 7, "ev": "modal_back_fallback", "t": 1795530064, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530077, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 8, "score": 0.631, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530094, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 8, "ev": "modal_back_fallback", "t": 1795530097, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530110, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 9, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530126, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 9, "ev": "modal_back_fallback", "t": 1795530129, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530142, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 10, "score": 0.641, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530157, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 10, "ev": "modal_back_fallback", "t": 1795530160, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530170, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 11, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530182, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 11, "ev": "modal_back_fallback", "t": 1795530186, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530195, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 12, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530207, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 12, "ev": "modal_back_fallback", "t": 1795530210, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530218, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 13, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530231, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 13, "ev": "modal_back_fallback", "t": 1795530234, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530243, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 14, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530260, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 14, "ev": "modal_back_fallback", "t": 1795530263, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530278, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 15, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530294, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 15, "ev": "modal_back_fallback", "t": 1795530298, "who": "[AAA]笑傲小小号单防"}
-{"ev": "intel_drawer_empty", "t": 1795530311, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 16, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530328, "who": "[AAA]笑傲小小号单防"}
-{"cycle": 16, "ev": "modal_back_fallback", "t": 1795530331, "who": "[AAA]笑傲小小号单防"}
 {"ev": "intel_drawer_empty", "t": 1795530344, "who": "[AAA]笑傲小小号单防"}
 {"cycle": 17, "score": 0.63, "at": [696, 129], "ev": "modal_close_lowconf", "t": 1795530361, "who": "[AAA]笑傲小小号单防"}
 {"cycle": 17, "ev": "modal_back_fallback", "t": 1795530364, "who": "[AAA]笑傲小小号单防"}
@@ -8998,3 +8950,51 @@
 {"ev": "gather_panel_reopened", "t": 1795968021, "who": "[AAA]笑傲小小号单防"}
 {"verified": false, "mode": "check", "ev": "gather_full_only", "t": 1795968035, "who": "[AAA]笑傲小小号单防"}
 {"res": "木材", "dispatched": false, "entries": 1, "ev": "gather_searched", "t": 1795968129, "who": "[AAA]笑傲小小号单防"}
+{"res": "煤矿", "ev": "gather_panel_fail", "t": 1795968162, "who": "[AAA]笑傲小小号单防"}
+{"verified": false, "mode": "check", "ev": "gather_full_only", "t": 1795968174, "who": "[AAA]笑傲小小号单防"}
+{"at": [359, 775], "ev": "gather_badge_hit", "t": 1795968218, "who": "[AAA]笑傲小小号单防"}
+{"at": [359, 775], "ev": "gather_badge_hit", "t": 1795968258, "who": "[AAA]笑傲小小号单防"}
+{"res": "煤矿", "cd_s": 4520, "lv": 6, "ev": "gather_cd_read", "t": 1795968271, "who": "[AAA]笑傲小小号单防"}
+{"res": "煤矿", "dispatched": true, "sent": true, "why": "no_frame", "entries": 1, "lvl": "fb>=7", "ev": "gather_searched", "t": 1795968271, "who": "[AAA]笑傲小小号单防"}
+{"verified": false, "mode": "check", "ev": "gather_full_only", "t": 1795968295, "who": "[AAA]笑傲小小号单防"}
+{"at": [359, 775], "ev": "gather_badge_hit", "t": 1795968328, "who": "[AAA]笑傲小小号单防"}
+{"res": "铁矿", "cd_s": 4450, "lv": 8, "ev": "gather_cd_read", "t": 1795968339, "who": "[AAA]笑傲小小号单防"}
+{"res": "铁矿", "dispatched": true, "sent": true, "why": "no_frame", "entries": 1, "lvl": 8, "ev": "gather_searched", "t": 1795968339, "who": "[AAA]笑傲小小号单防"}
+{"queue": "6/6", "rounds": 4, "sent": 8, "ev": "gather_queue_filled", "t": 1795968341, "who": "[AAA]笑傲小小号单防"}
+{"reason": "queue_full_topup", "sent": 8, "cd_left": 4451, "defer_s": 900, "ev": "gather_defer", "t": 1795968342, "who": "[AAA]笑傲小小号单防"}
+{"res_ok": 8, "sent": 8, "sent_any": true, "no_soldiers": false, "ev": "gather_round_done", "t": 1795968342, "who": "[AAA]笑傲小小号单防"}
+{"drew": 1, "ev": "hero_free_draw", "t": 1795968379, "who": "[AAA]笑傲小小号单防"}
+{"ev": "pet_no_pen", "t": 1795968402, "who": "[AAA]笑傲小小号单防"}
+{"k": 0, "kind": "talk", "idx": 0, "story": "风波平息下去以后，矿区的一切都 运转正常。如果还有更多订单，别 在旅途中遇到了凯西，和她聊聊吧。", "ev": "academy_event", "t": 1795968424, "who": "[AAA]笑傲小小号单防"}
+{"name": "凯西", "ev": "academy_talk", "t": 1795968430, "who": "[AAA]笑傲小小号单防"}
+{"k": 1, "kind": "none", "idx": 1, "story": "来得正好，我正急需一些物资，当 然，我会用一些珍藏来交换。 探险途中，你遇到了一个熟悉的身影。", "ev": "academy_event", "t": 1795968438, "who": "[AAA]笑傲小小号单防"}
+{"k": 1, "ev": "academy_advance", "t": 1795968442, "who": "[AAA]笑傲小小号单防"}
+{"k": 1, "kind": "none", "idx": 2, "story": "来得正好，我正急需一些物资，当 然，我会用一些珍藏来交换。 探险途中，你遇到了一个熟悉的身影。", "ev": "academy_event", "t": 1795968451, "who": "[AAA]笑傲小小号单防"}
+{"k": 1, "ev": "academy_advance", "t": 1795968457, "who": "[AAA]笑傲小小号单防"}
+{"k": 2, "kind": "none", "idx": 3, "story": "是时候为战队注入新鲜血液了，我 们正在吸纳更多的年轻人加入。 成交！你用多余的物资和老朋友换取了一", "ev": "academy_event", "t": 1795968465, "who": "[AAA]笑傲小小号单防"}
+{"k": 2, "ev": "academy_advance", "t": 1795968470, "who": "[AAA]笑傲小小号单防"}
+{"k": 2, "kind": "none", "idx": 4, "story": "是时候为战队注入新鲜血液了，我 们正在吸纳更多的年轻人加入。 成交！你用多余的物资和老朋友换取了一", "ev": "academy_event", "t": 1795968478, "who": "[AAA]笑傲小小号单防"}
+{"k": 2, "ev": "academy_advance", "t": 1795968484, "who": "[AAA]笑傲小小号单防"}
+{"k": 2, "kind": "none", "idx": 5, "story": "是时候为战队注入新鲜血液了，我 们正在吸纳更多的年轻人加入。 成交！你用多余的物资和老朋友换取了一", "ev": "academy_event", "t": 1795968492, "who": "[AAA]笑傲小小号单防"}
+{"k": 2, "ev": "academy_advance", "t": 1795968499, "who": "[AAA]笑傲小小号单防"}
+{"k": 3, "kind": "none", "idx": 6, "story": "", "ev": "academy_event", "t": 1795968507, "who": "[AAA]笑傲小小号单防"}
+{"k": 3, "ev": "academy_advance", "t": 1795968513, "who": "[AAA]笑傲小小号单防"}
+{"k": 4, "kind": "none", "idx": 7, "story": "", "ev": "academy_event", "t": 1795968522, "who": "[AAA]笑傲小小号单防"}
+{"k": 4, "ev": "academy_advance", "t": 1795968528, "who": "[AAA]笑傲小小号单防"}
+{"at": [545, 1035], "stations": 6, "events": 8, "sess": 1, "supplies_start": null, "supplies_end": null, "decremented": null, "ev": "academy_done", "t": 1795968536, "who": "[AAA]笑傲小小号单防"}
+{"ev": "dixin_no_entry", "t": 1795968564, "who": "[AAA]笑傲小小号单防"}
+{"task": 9, "mail": 10, "alliance": 0, "spots": 0, "dots_clicked": 3, "build": 0, "crystal": 0, "gather": 8, "hero": 1, "pet": 0, "ev": "town_reddots_done", "t": 1795968564, "who": "[AAA]笑傲小小号单防"}
+{"day": "20261129", "ev": "drawer_daily_sweep_done", "t": 1795968564, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 3, "frm": "town", "to": "wild", "sw": 0.999, "st": 0.285, "ev": "view_switch", "t": 1795968568, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 3, "score": 0.626, "at": [669, 132], "ev": "modal_close_lowconf", "t": 1795968580, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 3, "ev": "modal_back_fallback", "t": 1795968583, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 3, "tries": 4, "ev": "not_board", "t": 1795968584, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 4, "score": 0.626, "at": [669, 132], "ev": "modal_close_lowconf", "t": 1795968616, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 4, "ev": "modal_back_fallback", "t": 1795968622, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 4, "ev": "modal_back_fallback", "t": 1795968626, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 4, "tries": 4, "ev": "not_board", "t": 1795968626, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 5, "score": 0.626, "at": [669, 132], "ev": "modal_close_lowconf", "t": 1795968654, "who": "[AAA]笑傲小小号单防"}
+{"cycle": 5, "ev": "modal_back_fallback", "t": 1795968658, "who": "[AAA]笑傲小小号单防"}
+{"n": 9, "ev": "intel_drawer_exec", "t": 1795968671, "who": "[AAA]笑傲小小号单防"}
+{"k": 9, "ev": "intel_drawer_claimed", "t": 1795968682, "who": "[AAA]笑傲小小号单防"}
+{"explore_claimed": 0, "ev": "idle_sweep", "t": 1795968705, "who": "[AAA]笑傲小小号单防"}
